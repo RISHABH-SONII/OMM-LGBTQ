@@ -25,6 +25,8 @@ class Login extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final height = MediaQuery.of(context).size.height;
+    final width = MediaQuery.of(context).size.width;
     return PopScope(
       canPop: false,
       child: Scaffold(
@@ -233,15 +235,17 @@ class Login extends StatelessWidget {
               ),
               //Spacer(),
               Container(
+                height: 150,
+                width: double.infinity,
                 padding: EdgeInsets.symmetric(horizontal: 25),
                 child: Image.asset(
                   "asset/onlymalemen_logo1.jpg",
-                  fit: BoxFit.cover,
-                  height: MediaQuery.of(context).size.height/6,
+                  fit: BoxFit.contain,
+                  // height: MediaQuery.of(context).size.height/6,
                 ),
               ),
               SizedBox(
-                height: 20,
+                height: height/44,
               ),
               Center(
                 child: GestureDetector(
@@ -316,12 +320,12 @@ class Login extends StatelessWidget {
   //   }
   // }
 
-  String? encodeQueryParameters(Map<String, String> params) {
-    return params.entries
-        .map((e) =>
-            '${Uri.encodeComponent(e.key)}=${Uri.encodeComponent(e.value)}')
-        .join('&');
-  }
+  // String? encodeQueryParameters(Map<String, String> params) {
+  //   return params.entries
+  //       .map((e) =>
+  //           '${Uri.encodeComponent(e.key)}=${Uri.encodeComponent(e.value)}')
+  //       .join('&');
+  // }
 
   Future<User> handleFacebookLogin(context) async {
     late User user;

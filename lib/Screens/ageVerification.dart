@@ -1241,7 +1241,7 @@ class _AgeVerificationScreenState extends State<AgeVerificationScreen> {
             mainAxisSize: MainAxisSize.min,
             children: [
               Text(
-                "To continue using this app, you must verify your age.",
+                "To use this app you must verify your age.",
                 style: TextStyle(
                     color: Colors.black,
                     fontSize: 14,
@@ -1250,7 +1250,7 @@ class _AgeVerificationScreenState extends State<AgeVerificationScreen> {
               ),
               SizedBox(height: 8.0),
               Text(
-                "Please send us a selfie holding your government-issued ID to one of the following email addresses:",
+                "Email your screenshot of your AI age estimator and the app you are joining to:",
                 style: TextStyle(
                     color: Colors.black,
                     fontSize: 14,
@@ -1283,31 +1283,13 @@ class _AgeVerificationScreenState extends State<AgeVerificationScreen> {
               ),
               SizedBox(height: 8.0),
               Text(
-                "Our team will manually review your submission.",
+                "If we determine that you may not be above the age of 18, we may ask you for a selfie with your photo ID included. We will then verify you manually and you will be able go to the login and enter the app.",
                 style: TextStyle(
                     color: Colors.black,
                     fontSize: 14,
                     fontWeight: FontWeight.w400,
                     fontFamily: "Poppins-Regular"),
               ),
-              SizedBox(height: 8.0),
-              Text(
-                "After successful verification, please log in again after the specified review period to access the app.",
-                style: TextStyle(
-                    color: Colors.black,
-                    fontSize: 14,
-                    fontWeight: FontWeight.w400,
-                    fontFamily: "Poppins-Regular"),
-              ),
-              SizedBox(height: 8.0),
-              Text(
-                "You cannot enter the app until your age has been verified.",
-                style: TextStyle(
-                    color: Colors.black,
-                    fontSize: 14,
-                    fontWeight: FontWeight.w400,
-                    fontFamily: "Poppins-Regular"),
-              )
             ],
           ),
           actionsPadding: EdgeInsets.zero,

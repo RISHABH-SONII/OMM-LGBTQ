@@ -21,7 +21,7 @@ class Splash extends StatelessWidget {
                   height: 120,
                   width: 200,
                   child: Image.asset(
-                    "asset/tharky.png",
+                    "asset/onlymalemen_logo.jpg",
                     fit: BoxFit.contain,
                   )),
             ));

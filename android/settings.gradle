@@ -1,3 +1,4 @@
+rootProject.name = "only_male_men"
 include ':app'
 
 def flutterProjectRoot = rootProject.projectDir.parentFile.toPath()

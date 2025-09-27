@@ -162,11 +162,12 @@ class _SignInScreenState extends State<SignInScreen> {
           children: [
             Column(
               children: <Widget>[
+                SizedBox(
+                  height: 15,
+                ),
                 Image.asset(
                   "asset/onlymalemen_logo.jpg",
                   fit: BoxFit.contain,
-                  height: MediaQuery.of(context).size.height/3.25,
-                  width: double.infinity,
                 ),
               ],
             ),
@@ -265,7 +266,7 @@ class _SignInScreenState extends State<SignInScreen> {
 
   Widget _buildTcAcceptWidget() {
     return Row(
-      mainAxisAlignment: MainAxisAlignment.start,
+      mainAxisAlignment: MainAxisAlignment.center,
       children: [
         RichTextWidget(
           list: [
