@@ -131,7 +131,7 @@ class _SignUpScreenState extends State<SignUpScreen> {
             ),
             8.height,
             Text(
-              "The Lazy Man's Only Fans"
+              "Where Men Can Be Man"
                   .tr()
                   .toString(),
               style: primaryTextStyle(size: 15, color: white),

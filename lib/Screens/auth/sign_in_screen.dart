@@ -130,11 +130,17 @@ class _SignInScreenState extends State<SignInScreen> {
               ),
               8.height,
               Text(
-                "Hopefully you'll find a perfect style for you. Please sign in to your account as we care your privacy."
+                "Where Men Can Be Man"
                     .tr()
                     .toString(),
-                style: primaryTextStyle(size: 10, color: white),
+                style: primaryTextStyle(size: 15, color: white),
               ),
+              // Text(
+              //   "Hopefully you'll find a perfect style for you. Please sign in to your account as we care your privacy."
+              //       .tr()
+              //       .toString(),
+              //   style: primaryTextStyle(size: 10, color: white),
+              // ),
             ],
           ),
         ),

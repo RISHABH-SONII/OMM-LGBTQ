@@ -79,7 +79,7 @@ class Login extends StatelessWidget {
                 ],
               ),
               Column(children: <Widget>[
-                SizedBox(height: MediaQuery.of(context).size.height/35),
+                SizedBox(height: MediaQuery.of(context).size.height / 35),
                 Container(
                   child: Text(
                     "By tapping 'Log in', you agree with our \n Terms.Learn how we process your data in \n our Privacy Policy and Cookies Policy."
@@ -245,7 +245,7 @@ class Login extends StatelessWidget {
                 ),
               ),
               SizedBox(
-                height: height/44,
+                height: height / 44,
               ),
               Center(
                 child: GestureDetector(
@@ -263,6 +263,12 @@ class Login extends StatelessWidget {
                 ),
               ),
               SizedBox(height: 10),
+              Center(
+                child: Text(
+                  "Where men can be men",
+                  style: TextStyle(color: Colors.white),
+                ),
+              )
             ],
           ),
         ),
